@@ -65,7 +65,9 @@ Toda la documentación formal del sistema, incluyendo la Especificación de Requ
 Autor
 
 Hugo David Burgos Trejo
+
 David Burgos
+
 Estudiante de Ingeniería de Software UCC
 
 
